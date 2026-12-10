@@ -7,5 +7,6 @@ project:
     - file: lecture_16_example.ipynb
     - file: project1.ipynb
     - file: project2.ipynb
+    - file: project_3.ipynb
 site:
   template: book-theme
