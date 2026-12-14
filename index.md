@@ -2,7 +2,7 @@
 
 Welcome to my Computing in Context portfolio.
 
-[Selected work](https://fossilofshellfish.github.io/selected-work/)
+[Research & Projects](https://fossilofshellfish.github.io/research+projects/)
 
 ## Projects
 

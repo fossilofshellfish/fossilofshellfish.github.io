@@ -43,6 +43,7 @@ jobs:
         run: |
           unzip -n selected-work-site.zip -d _build/html
           test -f _build/html/selected-work/index.html
+          test -f _build/html/research+projects/index.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
