@@ -39,6 +39,11 @@ jobs:
         run: |
           jupyter book build --html
 
+      - name: Add selected work portfolio
+        run: |
+          unzip -n selected-work-site.zip -d _build/html
+          test -f _build/html/selected-work/index.html
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
